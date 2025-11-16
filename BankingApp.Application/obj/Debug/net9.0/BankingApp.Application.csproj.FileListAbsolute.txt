@@ -1,0 +1,15 @@
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\obj\Debug\net9.0\BankingApp.Application.csproj.AssemblyReference.cache
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\obj\Debug\net9.0\BankingApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\obj\Debug\net9.0\BankingApp.Application.AssemblyInfoInputs.cache
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\obj\Debug\net9.0\BankingApp.Application.AssemblyInfo.cs
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\obj\Debug\net9.0\BankingApp.Application.csproj.CoreCompileInputs.cache
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\bin\Debug\net9.0\BankingApp.Application.deps.json
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\bin\Debug\net9.0\BankingApp.Application.dll
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\bin\Debug\net9.0\BankingApp.Application.pdb
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\bin\Debug\net9.0\BankingApp.Domain.dll
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\bin\Debug\net9.0\BankingApp.Domain.pdb
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\obj\Debug\net9.0\BankingA.078AA47D.Up2Date
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\obj\Debug\net9.0\BankingApp.Application.dll
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\obj\Debug\net9.0\refint\BankingApp.Application.dll
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\obj\Debug\net9.0\BankingApp.Application.pdb
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Application\obj\Debug\net9.0\ref\BankingApp.Application.dll

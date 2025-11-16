@@ -1,0 +1,11 @@
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Domain\bin\Debug\net9.0\BankingApp.Domain.deps.json
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Domain\bin\Debug\net9.0\BankingApp.Domain.dll
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Domain\bin\Debug\net9.0\BankingApp.Domain.pdb
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Domain\obj\Debug\net9.0\BankingApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Domain\obj\Debug\net9.0\BankingApp.Domain.AssemblyInfoInputs.cache
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Domain\obj\Debug\net9.0\BankingApp.Domain.AssemblyInfo.cs
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Domain\obj\Debug\net9.0\BankingApp.Domain.csproj.CoreCompileInputs.cache
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Domain\obj\Debug\net9.0\BankingApp.Domain.dll
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Domain\obj\Debug\net9.0\refint\BankingApp.Domain.dll
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Domain\obj\Debug\net9.0\BankingApp.Domain.pdb
+c:\Users\hemze\Desktop\ProgramFiles\BankingApp\BankingApp.Domain\obj\Debug\net9.0\ref\BankingApp.Domain.dll

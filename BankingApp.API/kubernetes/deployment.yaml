@@ -1,0 +1,48 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: bankingapp-api
+  labels:
+    app: bankingapp-api
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: bankingapp-api
+  template:
+    metadata:
+      labels:
+        app: bankingapp-api
+    spec:
+      # Uncomment and configure if pulling from a private registry
+      # imagePullSecrets:
+      #   - name: ghcr-pull-secret
+      containers:
+        - name: api
+          image: ghcr.io/REPLACE_WITH_OWNER/bankingapp-api:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8080
+          livenessProbe:
+            httpGet:
+              path: /health/live
+              port: 8080
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          readinessProbe:
+            httpGet:
+              path: /health/ready
+              port: 8080
+            initialDelaySeconds: 3
+            periodSeconds: 10
+          env:
+            - name: ASPNETCORE_URLS
+              value: "http://+:8080"
+            - name: ConnectionStrings__DefaultConnection
+              value: "DataSource=/app/data/bankingapp.db"
+          volumeMounts:
+            - name: data
+              mountPath: /app/data
+      volumes:
+        - name: data
+          emptyDir: {}
